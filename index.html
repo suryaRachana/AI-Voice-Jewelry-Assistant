@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jewelry Voice Assistant</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #f5f5f5;
+        }
+
+        h2 {
+            color: #b76e79;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background: #b76e79;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 20px auto;
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        img {
+            width: 200px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>💎 Jewelry Voice Assistant</h2>
+
+<button onclick="startListening()">🎤 Speak</button>
+
+<div class="card">
+    <p id="userText">You: </p>
+    <p id="aiText">Assistant: </p>
+
+    <img id="productImage" />
+    <p id="price"></p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
